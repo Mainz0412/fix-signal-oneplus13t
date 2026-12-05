@@ -1,7 +1,6 @@
 id=fix-signal-oneplus13t
-name=Fixes for OnePlus 13T
-version=v16.0.2026.03.17
-versionCode=10
-author=Fly (modified by Anya Lin)
-description=Fix signal and OnePlus 13T CN on OxygenOS 16. **To fix bootloop on OxygenOS 15, press "Action" below before you click the "Reboot" after finishing OTA System Update.**
-updateJson=https://raw.githubusercontent.com/muink/fix-signal-oneplus13t/main/update.json
+name=Fixes for OnePlus 13T (OOS 17)
+version=v17.0.3
+versionCode=12
+author=Mainz0412
+description=NVBK signal fix for the Chinese-market OnePlus 13T (24821) on OxygenOS 17. Uses the ColorOS 17.0.1.201 NVBK image.
